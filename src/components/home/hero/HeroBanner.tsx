@@ -18,7 +18,7 @@ interface CyclingTitleProps {
 }
 
 function CyclingTitle({
-  staticLine = "Premium ELevator Solutions for",
+  staticLine = "Premium Elevator Solutions for Builders & Contractors in UAE",
   words = CYCLING_WORDS,
 }: CyclingTitleProps) {
   const [index, setIndex] = useState(0);
@@ -39,13 +39,13 @@ function CyclingTitle({
   return (
     <h1 className={styles.cyclingTitle}>
       <span className={styles.staticLine}>{staticLine}</span>{" "}
-      <span
+      {/* <span
         className={`${styles.cyclingWord} ${
           animating ? styles.wordExit : styles.wordEnter
         }`}
       >
         {words[index]}
-      </span>
+      </span> */}
     </h1>
   );
 }
@@ -140,28 +140,4 @@ export default function HeroBanner({
   );
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+// comment all about cyclict text(leave staticline i want it) and code still working(dont delete just comment out)

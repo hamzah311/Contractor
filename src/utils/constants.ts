@@ -3,8 +3,8 @@ export const HERO_TEXTS = {
         hero: {
             // Heading: "Private Home Elevators Designed for Luxury Villas in the UAE",
             // highlightedText: "Elevation",
-            subHeading: "Advanced, reliable, and design-focused commercial lift systems crafted for offices, hotels, retail spaces, and modern commercial developments.",
-            buttonText: "Get a free quote",
+            subHeading: "Invent Elevator partners with contractors, developers, and construction professionals to deliver reliable, space-efficient, and luxury elevator systems for modern residential and commercial projects.",
+            buttonText: "Partner with us",
         },
     },
     CAR: {

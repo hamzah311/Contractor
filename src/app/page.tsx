@@ -28,6 +28,7 @@ import ProcessSteps from "@/components/home/processsteps/ProcessSteps";
 import ContactForm from "@/components/home/contactform/ContactForm";
 import IndustriesSection from "@/components/home/industriessection/IndustriesSection";
 import SafetySection from "@/components/home/safetysection/SafetySection";
+import CoverageSection from "@/components/home/coveragesection/CoverageSection";
 
 export default function Home() {
   const current_theme: LandingType = "HOME";
@@ -38,14 +39,14 @@ export default function Home() {
       <Navbar />
       <HeroBanner data={HERO_TEXTS[current_theme]} />
       <ContactForm />
-      <StatsSection />
       <MarqueeLogos />
+      <StatsSection />
       <ProjectsSection />
       {/* <AboutSection /> */}
       {/* <MarqueeSection /> */}
       <IndustriesSection />
-      <SeriesSection />
-      <FeaturesSection />
+      {/* <SeriesSection /> */}
+      {/* <FeaturesSection /> */}
       <ProcessSteps />
       {/* <CtaBanner /> */}
       {/* <SolutionsSection /> */}
@@ -59,6 +60,7 @@ export default function Home() {
       <Testimonial data={TESTIMONIAL[current_theme]} /> 
       */}
       < SafetySection />
+      < CoverageSection />
       <ReviewSection />
       <FaqContact />
       <ContactBanner />

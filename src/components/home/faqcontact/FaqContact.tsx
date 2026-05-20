@@ -12,33 +12,33 @@ interface FaqItem {
 const faqs: FaqItem[] = [
   {
     id: "01",
-    question: "What types of commercial lifts do you offer?",
+    question: "What elevator solutions do you provide for contractors and builders?",
     answer:
-      "We provide commercial lift solutions including passenger elevators, mall lifts, office building elevators, hospital lifts, goods lifts, and customized systems for commercial projects.",
+      "We provide complete elevator solutions including home & villa elevators, commercial elevators, panoramic glass lifts, and cargo & service elevators for residential and commercial projects across the UAE.",
   },
   {
     id: "02",
-    question: "Do you provide customized lift solutions?",
+    question: "Do you offer customized elevator systems for projects?",
     answer:
-      "Yes, we design custom commercial lift systems tailored to your building layout, traffic requirements, and architectural aesthetics.",
+      "Yes, Invent Elevator designs customized lift solutions tailored to project layouts, architectural requirements, space availability, and traffic needs for villas, residential buildings, and commercial developments.",
   },
   {
     id: "03",
-    question: "Are your lifts safe during power failures?",
+    question: "Can you support contractors throughout the project process?",
     answer:
-      "All our lifts are equipped with Automatic Rescue Devices (ARD) that safely move the cabin to the nearest floor during a power outage.",
+      "Absolutely. We work closely with contractors, consultants, and developers through site inspections, technical consultations, planning, installation coordination, testing, and ongoing maintenance support.",
   },
   {
     id: "04",
-    question: "Do you offer installation and maintenance services?",
+    question: "Are your elevators compliant with UAE safety standards?",
     answer:
-      "Yes, we provide complete installation, testing, maintenance contracts, and responsive technical support across the UAE.",
+      "Yes, all our elevator systems are engineered with advanced safety features and are designed to meet UAE quality, operational, and safety standards for reliable long-term performance.",
   },
   {
     id: "05",
-    question: "How long does installation usually take?",
+    question: "Which areas do you serve in the UAE?",
     answer:
-      "Installation timelines depend on the project size, but most commercial lift installations are completed efficiently within the scheduled project timeframe.",
+      "Invent Elevator provides professional elevator solutions and technical support for contractors and builders across Dubai, Sharjah, Abu Dhabi, and surrounding UAE regions.",
   },
 ];
 
@@ -164,7 +164,7 @@ export default function FaqContact() {
         {/* ── Right: Image ── */}
 <div className={styles.imageSide}>
   <img
-    src="/images/faq-image.jpeg"
+    src="/contractor/images/faq-image.jpeg"
     alt="Invent Elevator"
     className={styles.sideImage}
   />

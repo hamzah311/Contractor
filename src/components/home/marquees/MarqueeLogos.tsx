@@ -1,57 +1,94 @@
+"use client";
+
 import styles from "./MarqueeLogos.module.css";
 
-const topLogos = [
-  { src: "/logos/logo-2.png",  alt: "Logo 2" },
-  { src: "/logos/logo-3.png",  alt: "Logo 3" },
-  { src: "/logos/logo-4.png",  alt: "Logo 4" },
-  { src: "/logos/logo-5.png",  alt: "Logo 5" },
-  { src: "/logos/logo-6.png",  alt: "Logo 6" },
-  { src: "/logos/logo-7.png",  alt: "Logo 7" },
-  { src: "/logos/logo-9.png",  alt: "Logo 9" },
-  { src: "/logos/logo-10.png", alt: "Logo 10" },
-  { src: "/logos/logo-11.png", alt: "Logo 11" },
-  { src: "/logos/logo-12.png", alt: "Logo 12" },
-  { src: "/logos/logo-13.png", alt: "Logo 13" },
-  { src: "/logos/logo-14.png", alt: "Logo 14" },
+const LOGOS = [
+  { src: "contractor//logos/logo-1.png", alt: "Logo 1" },
+  { src: "contractor//logos/logo-2.png", alt: "Logo 2" },
+  { src: "contractor//logos/logo-3.png", alt: "Logo 3" },
+  { src: "contractor//logos/logo-4.png", alt: "Logo 4" },
+  { src: "contractor//logos/logo-5.png", alt: "Logo 5" },
+
+  { src: "contractor//logos/logo-6.png", alt: "Logo 6" },
+  { src: "contractor//logos/logo-7.png", alt: "Logo 7" },
+  { src: "contractor//logos/logo-8.png", alt: "Logo 8" },
+  { src: "contractor//logos/logo-9.png", alt: "Logo 9" },
+
+  { src: "contractor//logos/logo-10.png", alt: "Logo 10" },
+  { src: "contractor//logos/logo-11.png", alt: "Logo 11" },
+  { src: "contractor//logos/logo-12.png", alt: "Logo 12" },
 ];
-
-interface LogoRowProps {
-  logos: { src: string; alt: string }[];
-  direction: "left" | "right";
-}
-
-function LogoRow({ logos, direction }: LogoRowProps) {
-  const repeated = [...logos, ...logos, ...logos];
-
-  return (
-    <div className={styles.rowWrapper}>
-      <div
-        className={`${styles.track} ${
-          direction === "left" ? styles.trackLeft : styles.trackRight
-        }`}
-      >
-        {repeated.map((logo, i) => (
-          <div className={styles.logoCard} key={`${logo.alt}-${i}`}>
-            <img src={logo.src} alt={logo.alt} className={styles.logoImg} />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
 
 export default function MarqueeLogos() {
   return (
     <section className={styles.section}>
-
+      
       {/* Heading */}
       <div className={styles.headingRow}>
-        <span className={styles.line} />
-        <h2 className={styles.heading}>Our Partners</h2>
-        <span className={styles.line} />
+        <h2 className={styles.heading}>
+          Our Partners
+        </h2>
       </div>
 
-      <LogoRow logos={topLogos} direction="left" />
+      {/* Desktop Grid */}
+      <div className={styles.desktopGrid}>
+
+        {/* Row 1 → 5 logos */}
+        <div className={styles.logoRow}>
+          {LOGOS.slice(0, 5).map((logo, index) => (
+            <div key={index} className={styles.logoCard}>
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                className={styles.logoImg}
+              />
+            </div>
+          ))}
+        </div>
+
+        {/* Row 2 → 4 centered */}
+        <div className={styles.logoRow4}>
+          {LOGOS.slice(5, 9).map((logo, index) => (
+            <div key={index} className={styles.logoCard}>
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                className={styles.logoImg}
+              />
+            </div>
+          ))}
+        </div>
+
+        {/* Row 3 → 3 centered */}
+        <div className={styles.logoRow3}>
+          {LOGOS.slice(9, 12).map((logo, index) => (
+            <div key={index} className={styles.logoCard}>
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                className={styles.logoImg}
+              />
+            </div>
+          ))}
+        </div>
+
+      </div>
+
+      {/* Mobile Carousel */}
+      <div className={styles.mobileWrapper}>
+        <div className={`${styles.track} ${styles.trackLeft}`}>
+          {[...LOGOS, ...LOGOS].map((logo, index) => (
+            <div key={index} className={styles.mobileLogoCard}>
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                className={styles.logoImg}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
     </section>
   );
 }

@@ -6,57 +6,57 @@ import styles from "./ReviewSection.module.css";
 const REVIEWS_DEFAULT = [
   {
     name: "Ahmed Al Mansoori",
-    location: "Business Bay, UAE",
+    location: "Dubai, UAE",
     rating: 5,
     review:
-      "Invent Elevator delivered a premium commercial lift solution for our office tower with exceptional finishing and smooth performance.",
+      "Smooth installation, premium quality, and excellent project coordination.",
     initials: "AM",
-    image: "/images/reviews/space.jpeg",
+    image: "/contractor/images/reviews/space.jpeg",
   },
   {
     name: "Omar Al Falasi",
-    location: "Downtown Dubai, UAE",
-    rating: 5,
-    review:
-      "Professional execution from start to finish. The passenger lifts perfectly complement our commercial building interiors.",
-    initials: "OF",
-    image: "/images/reviews/passngr2.png",
-  },
-  {
-    name: "Khalid Al Marri",
-    location: "Dubai Marina, UAE",
-    rating: 5,
-    review:
-      "The installation process was fast, organized, and caused minimal disruption to our operations.",
-    initials: "KM",
-    image: "/images/reviews/installation.jpeg",
-  },
-  {
-    name: "Fatima Al Hashmi",
-    location: "Abu Dhabi, UAE",
-    rating: 5,
-    review:
-      "Excellent lift quality and reliable performance. Our visitors immediately notice the modern design and smooth ride.",
-    initials: "FH",
-    image: "/images/reviews/panoramic2.png",
-  },
-  {
-    name: "Saeed Al Mazrouei",
     location: "Sharjah, UAE",
     rating: 5,
     review:
-      "Highly impressed with the German components and overall build quality. The team handled everything professionally.",
+      "Customized lift solutions delivered professionally and on schedule.",
+    initials: "OF",
+    image: "/contractor/images/reviews/passngr2.png",
+  },
+  {
+    name: "Khalid Al Marri",
+    location: "Abu Dhabi, UAE",
+    rating: 5,
+    review:
+      "Reliable technical support and outstanding finishing quality.",
+    initials: "KM",
+    image: "/contractor/images/reviews/installation.jpeg",
+  },
+  {
+    name: "Fatima Al Hashmi",
+    location: "Dubai Marina, UAE",
+    rating: 5,
+    review:
+      "The panoramic elevator added a luxury touch to our project.",
+    initials: "FH",
+    image: "/contractor/images/reviews/panoramic2.png",
+  },
+  {
+    name: "Saeed Al Mazrouei",
+    location: "Business Bay, UAE",
+    rating: 5,
+    review:
+      "Professional execution with strong focus on safety and quality.",
     initials: "SM",
-    image: "/images/reviews/minimal.jpeg",
+    image: "/contractor/images/reviews/minimal.jpeg",
   },
   {
     name: "Mariam Al Nuaimi",
-    location: "Dubai Silicon Oasis, UAE",
+    location: "Downtown Dubai, UAE",
     rating: 5,
     review:
-      "A reliable partner for commercial lift projects. The final installation exceeded our expectations in both quality and aesthetics.",
+      "A dependable partner for modern residential lift projects.",
     initials: "MN",
-    image: "/images/reviews/seamless.jpeg",
+    image: "/contractor/images/reviews/seamless.jpeg",
   },
 ];
 

@@ -5,197 +5,360 @@ import styles from "./IndustriesSection.module.css";
 
 const INDUSTRIES = [
   {
-    title: "Corporate Offices",
+    title: "Site Inspection",
     icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8" y="10" width="48" height="46" rx="2" stroke="currentColor" strokeWidth="2.5" />
-        <line x1="8" y1="24" x2="56" y2="24" stroke="currentColor" strokeWidth="2.5" />
-        <line x1="32" y1="10" x2="32" y2="56" stroke="currentColor" strokeWidth="2.5" />
-        <rect x="16" y="32" width="8" height="8" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="40" y="32" width="8" height="8" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="16" y="14" width="8" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="40" y="14" width="8" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="24" y="44" width="16" height="12" rx="1" stroke="currentColor" strokeWidth="2" />
-      </svg>
-    ),
-  },
-  {
-    title: "Hotels & Resorts",
-    icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M8 56V16L32 6L56 16V56" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-        <rect x="22" y="36" width="20" height="20" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="14" y="24" width="8" height="8" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="42" y="24" width="8" height="8" rx="1" stroke="currentColor" strokeWidth="2" />
-        <circle cx="32" cy="20" r="4" stroke="currentColor" strokeWidth="2" />
-        <line x1="32" y1="36" x2="32" y2="56" stroke="currentColor" strokeWidth="2" />
-      </svg>
-    ),
-  },
-  {
-    title: "Shopping Malls",
-    icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M8 24L20 8H44L56 24V56H8V24Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-        <line x1="8" y1="24" x2="56" y2="24" stroke="currentColor" strokeWidth="2.5" />
-        <rect x="22" y="34" width="20" height="22" rx="1" stroke="currentColor" strokeWidth="2" />
-        <line x1="32" y1="34" x2="32" y2="56" stroke="currentColor" strokeWidth="2" />
-        <path d="M26 14C26 14 24 20 32 20C40 20 38 14 38 14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-      </svg>
-    ),
-  },
-  {
-    title: "Schools & Colleges",
-    icon: (
-      <svg
-  viewBox="0 0 64 64"
-  fill="none"
-  xmlns="http://www.w3.org/2000/svg"
->
-  {/* <!-- School Roof --> */}
-  <path
-    d="M6 24L32 10L58 24"
+      <svg viewBox="0 0 64 64" fill="none">
+  <circle
+    cx="28"
+    cy="28"
+    r="10"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
+  <line
+    x1="36"
+    y1="36"
+    x2="46"
+    y2="46"
     stroke="currentColor"
     strokeWidth="2.5"
     strokeLinecap="round"
-    strokeLinejoin="round"
   />
 
-  {/* <!-- Main Building --> */}
   <rect
-    x="10"
-    y="24"
-    width="44"
-    height="30"
+    x="16"
+    y="14"
+    width="20"
+    height="32"
     rx="2"
     stroke="currentColor"
     strokeWidth="2.5"
   />
 
-  {/* <!-- Center Door --> */}
-  <rect
-    x="27"
-    y="38"
-    width="10"
-    height="16"
-    rx="1"
-    stroke="currentColor"
-    strokeWidth="2"
-  />
-
-  {/* <!-- Left Windows --> */}
-  <rect
-    x="16"
-    y="32"
-    width="7"
-    height="7"
-    rx="1"
-    stroke="currentColor"
-    strokeWidth="2"
-  />
-
-  <rect
-    x="16"
-    y="43"
-    width="7"
-    height="7"
-    rx="1"
-    stroke="currentColor"
-    strokeWidth="2"
-  />
-
-  {/* <!-- Right Windows --> */}
-  <rect
-    x="41"
-    y="32"
-    width="7"
-    height="7"
-    rx="1"
-    stroke="currentColor"
-    strokeWidth="2"
-  />
-
-  <rect
-    x="41"
-    y="43"
-    width="7"
-    height="7"
-    rx="1"
-    stroke="currentColor"
-    strokeWidth="2"
-  />
-
-  {/* <!-- Flag Pole --> */}
   <line
-    x1="32"
-    y1="10"
-    x2="32"
-    y2="2"
+    x1="26"
+    y1="18"
+    x2="26"
+    y2="42"
     stroke="currentColor"
     strokeWidth="2"
+    strokeDasharray="3 3"
+  />
+</svg>
+    ),
+  },
+  {
+    title: "Technical Consultation",
+    icon: (
+      <svg viewBox="0 0 64 64" fill="none">
+  <rect
+    x="14"
+    y="12"
+    width="36"
+    height="40"
+    rx="2"
+    stroke="currentColor"
+    strokeWidth="2.5"
   />
 
-  {/* <!-- Flag --> */}
+  <circle
+    cx="32"
+    cy="24"
+    r="5"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
   <path
-    d="M32 3H42L39 8L42 13H32"
+    d="M24 40C24 35.5 27.5 32 32 32C36.5 32 40 35.5 40 40"
     stroke="currentColor"
-    strokeWidth="2"
-    strokeLinejoin="round"
+    strokeWidth="2.5"
+    strokeLinecap="round"
   />
 
-  {/* <!-- Ground --> */}
   <line
-    x1="6"
-    y1="54"
-    x2="58"
-    y2="54"
+    x1="50"
+    y1="18"
+    x2="56"
+    y2="18"
     stroke="currentColor"
-    strokeWidth="2"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <line
+    x1="50"
+    y1="28"
+    x2="56"
+    y2="28"
+    stroke="currentColor"
+    strokeWidth="2.5"
     strokeLinecap="round"
   />
 </svg>
     ),
   },
   {
-    title: "Hospitals",
+    title: "Planning & Design",
     icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8" y="14" width="48" height="42" rx="2" stroke="currentColor" strokeWidth="2.5" />
-        <path d="M22 8H42V18H22V8Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-        <line x1="32" y1="28" x2="32" y2="44" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-        <line x1="24" y1="36" x2="40" y2="36" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-        <rect x="14" y="42" width="10" height="14" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="40" y="42" width="10" height="14" rx="1" stroke="currentColor" strokeWidth="2" />
-      </svg>
+      <svg viewBox="0 0 64 64" fill="none">
+  <rect
+    x="14"
+    y="12"
+    width="36"
+    height="40"
+    rx="2"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
+  <line
+    x1="22"
+    y1="20"
+    x2="42"
+    y2="20"
+    stroke="currentColor"
+    strokeWidth="2"
+  />
+
+  <line
+    x1="22"
+    y1="28"
+    x2="42"
+    y2="28"
+    stroke="currentColor"
+    strokeWidth="2"
+  />
+
+  <line
+    x1="22"
+    y1="36"
+    x2="34"
+    y2="36"
+    stroke="currentColor"
+    strokeWidth="2"
+  />
+
+  <path
+    d="M48 46L56 54"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <circle
+    cx="44"
+    cy="42"
+    r="8"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+</svg>
     ),
   },
   {
-    title: "Warehouses",
+    title: "Installation Coordination",
     icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M4 28L32 8L60 28V58H4V28Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-        <line x1="4" y1="28" x2="60" y2="28" stroke="currentColor" strokeWidth="2.5" />
-        <rect x="14" y="36" width="12" height="22" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="38" y="36" width="12" height="22" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="26" y="36" width="12" height="12" rx="1" stroke="currentColor" strokeWidth="2" />
-        <line x1="32" y1="8" x2="32" y2="28" stroke="currentColor" strokeWidth="2" strokeDasharray="3 3" />
-      </svg>
+      <svg viewBox="0 0 64 64" fill="none">
+  <rect
+    x="20"
+    y="10"
+    width="24"
+    height="44"
+    rx="2"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
+  <rect
+    x="26"
+    y="18"
+    width="12"
+    height="20"
+    rx="1"
+    stroke="currentColor"
+    strokeWidth="2"
+  />
+
+  <path
+    d="M10 20L20 20"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <path
+    d="M44 20L54 20"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <path
+    d="M32 54V60"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+</svg>
     ),
   },
   {
-    title: "Residential Towers",
+    title: "Testing & Handover",
     icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="16" y="4" width="32" height="56" rx="2" stroke="currentColor" strokeWidth="2.5" />
-        <rect x="22" y="10" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="36" y="10" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="22" y="22" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="36" y="22" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="22" y="34" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="36" y="34" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-        <rect x="26" y="46" width="12" height="14" rx="1" stroke="currentColor" strokeWidth="2" />
-        <line x1="8" y1="60" x2="56" y2="60" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-      </svg>
+      <svg viewBox="0 0 64 64" fill="none">
+  <rect
+    x="18"
+    y="10"
+    width="28"
+    height="44"
+    rx="2"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
+  <circle
+    cx="32"
+    cy="24"
+    r="6"
+    stroke="currentColor"
+    strokeWidth="2.5"
+  />
+
+  <path
+    d="M28 24L31 27L36 21"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+
+  <line
+    x1="24"
+    y1="40"
+    x2="40"
+    y2="40"
+    stroke="currentColor"
+    strokeWidth="2"
+  />
+</svg>
+    ),
+  },
+  {
+    title: "Maintenance & Support",
+    icon: (
+      <svg viewBox="0 0 64 64" fill="none">
+      <rect
+        x="18"
+        y="10"
+        width="28"
+        height="44"
+        rx="2"
+        stroke="currentColor"
+        strokeWidth="2.5"
+      />
+    
+      <circle
+        cx="32"
+        cy="32"
+        r="6"
+        stroke="currentColor"
+        strokeWidth="2.5"
+      />
+    
+      <path
+        d="M32 20V14"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    
+      <path
+        d="M32 50V44"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    
+      <path
+        d="M20 32H14"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    
+      <path
+        d="M50 32H44"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    </svg>
+    ),
+  },
+  {
+    title: "24/7 Emergency Assistance",
+    icon: (
+      <svg viewBox="0 0 64 64" fill="none">
+  {/* Headset */}
+  <path
+    d="M22 30C22 22 26 18 32 18C38 18 42 22 42 30"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <path
+    d="M18 30V38"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  <path
+    d="M46 30V38"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+  />
+
+  {/* 24 */}
+  {/* 24 */}
+<text
+  x="15"
+  y="52"
+  fill="currentColor"
+  fontSize="12"
+  fontWeight="700"
+  fontFamily="Arial"
+>
+  24
+</text>
+
+{/* Slash */}
+<line
+  x1="32"
+  y1="54"
+  x2="37"
+  y2="42"
+  stroke="currentColor"
+  strokeWidth="2"
+  strokeLinecap="round"
+/>
+
+{/* 7 */}
+<text
+  x="42"
+  y="52"
+  fill="currentColor"
+  fontSize="12"
+  fontWeight="700"
+  fontFamily="Arial"
+>
+  7
+</text>
+</svg>
     ),
   },
 ];
@@ -233,11 +396,11 @@ export default function IndustriesSection() {
   return (
     <section className={styles.wrapper}>
       <div className={styles.headingRow}>
-        <h2 className={styles.heading}>Industries We Serve</h2>
+        <h2 className={styles.heading}>End To End Support</h2>
       </div>
 
       <p className={styles.subheading}>
-        Commercial lift solutions designed for modern business environments.
+      Complete lift solutions from consultation and installation to maintenance and support.
       </p>
 
       <div className={styles.grid} ref={gridRef}>

@@ -138,7 +138,7 @@ const StatsSection = () => {
           {HEADLINES[currentHeadline]}
         </h2>
         <p className={styles.headlineSubtext}>
-        Premium commercial lifts for modern UAE buildings.
+        Reliable elevator solutions designed for modern commercial projects across the UAE.
         </p>
       </div>
 
